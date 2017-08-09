@@ -6,7 +6,7 @@ Most of these changes were related to usability issues that I had with the appli
 
 Here are the changes:
 
-*** Obnoxious Headers:** Many of Blender's keyboard shortcuts depend on which window your mouse cursor is hovering over. Unfortunately, Blender does not make it very obvious which window your mouse cursor is hovering over, and if you have a large screen or two monitors, it's not always immediately obvious where your mouse cursor is. As a result, I've implemented "obnoxious headers" which, while not pretty, make it blatantly obvious where your mouse cursor is at all times.
+* **Obnoxious Headers:** Many of Blender's keyboard shortcuts depend on which window your mouse cursor is hovering over. Unfortunately, Blender does not make it very obvious which window your mouse cursor is hovering over, and if you have a large screen or two monitors, it's not always immediately obvious where your mouse cursor is. As a result, I've implemented "obnoxious headers" which, while not pretty, make it blatantly obvious where your mouse cursor is at all times.
 
 *** Eliminate Popup Boxes:** I found it to be a tremendous headache to choose a menu option and then have a tiny, non-standard weird confirmation dialog box pop up in roughly the same position where the mouse cursor was. Because the dialog box was so tiny, I often clicked outside of it, having to perform the operation again. These tiny boxes have been replaced with a standard modal Windows OK/Cancel dialog box, which also have the advantage of being able to use keyboard shortcuts (Enter or Esc) to confirm or deny the action. 
 
